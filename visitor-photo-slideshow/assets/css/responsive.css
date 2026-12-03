@@ -1,0 +1,33 @@
+/* ===== VISTORA responsive ===== */
+html{-webkit-text-size-adjust:100%}img,video{max-width:100%}
+.gal{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}
+@media (max-width:1199.98px){.vhero-grid{gap:1.5rem}.cards{height:min(56vh,480px)}}
+@media (max-width:991.98px){
+ .vnav{top:8px;width:calc(100% - 16px);margin-top:8px;border-radius:20px}
+ .navbar-collapse{margin-top:.6rem;padding-top:.5rem;border-top:1px solid rgba(255,255,255,.25)}
+ .navbar .nav-link{padding:.8rem .5rem;font-size:1.05rem}.navbar .nav-link::after{left:.5rem;right:auto;width:36px;right:auto}
+ .vhero{min-height:auto;padding:2.2rem 1.4rem 3rem;border-radius:26px}
+ .vhero::before{background:linear-gradient(180deg,rgba(7,58,75,.9),rgba(7,58,75,.55) 60%,rgba(7,58,75,.85)),radial-gradient(circle at 80% 0,rgba(255,209,103,.25),transparent 50%)}
+ .vhero-grid{grid-template-columns:1fr;text-align:left}
+ .cards{height:auto;grid-template-columns:repeat(3,1fr);grid-template-rows:auto;gap:.7rem}
+ .vcard,.vcard:nth-child(1){grid-row:auto;aspect-ratio:3/4;border-radius:20px}
+}
+@media (max-width:767.98px){
+ body{background-attachment:scroll}
+ main.container{padding-top:1rem!important;padding-bottom:1.5rem!important}
+ .vtitle{font-size:clamp(3.2rem,17vw,5rem)}.vdesc{font-size:1rem}
+ .vcta .btn{display:block;width:100%;margin:0 0 .6rem!important}
+ .vcard .tag{left:8px;right:8px;top:6px;font-size:.62rem}.vcard .tag>span:last-child{display:none}
+ .step{padding:1.4rem}.step .n{font-size:4rem}.sec-h{margin:2.5rem 0 1.1rem}
+ .glass.p-5{padding:1.4rem!important}.glass.p-4{padding:1.25rem!important}
+ .form-control,.form-select{font-size:16px;min-height:48px}.btn-lg{padding:.75rem 1.4rem}
+ .gal{grid-template-columns:repeat(2,1fr);gap:.7rem}.gcard{border-radius:16px}.gcard figcaption{padding:.55rem .7rem;font-size:.85rem}
+ .table{font-size:.85rem}main table{display:block;overflow-x:auto;white-space:nowrap}
+ footer.glass{margin-top:2rem!important;border-radius:22px 22px 0 0}
+ .show .caption{padding:1.2rem}.show .controls{opacity:.7}
+ .modal-dialog{margin:.5rem}
+}
+@media (max-width:420px){.gal{grid-template-columns:1fr}.cards{gap:.5rem}.brand{font-size:1.15rem}.counter{font-size:.75rem}}
+@media (min-width:1600px){main.container{max-width:1400px}.vtitle{font-size:9.5rem}}
+@media (hover:none){.vcard:hover img,.gcard:hover img{transform:none}.row .glass:hover{transform:none}}
+@media (max-height:520px) and (orientation:landscape){.vhero{min-height:auto}.cards{height:200px}}

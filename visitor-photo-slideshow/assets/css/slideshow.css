@@ -1,0 +1,12 @@
+.show{background:#073A4B;overflow:hidden;color:#fff}
+.slide{position:fixed;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.2s ease}.slide.on{opacity:1}
+.caption{position:fixed;left:0;right:0;bottom:0;padding:2rem;font-size:clamp(1.2rem,3vw,2.2rem);background:linear-gradient(transparent,rgba(7,58,75,.85))}
+.controls{position:fixed;top:12px;right:12px;display:flex;gap:8px;opacity:.15;transition:opacity .3s}.controls:hover{opacity:1}
+.controls button,.controls a{background:rgba(255,255,255,.2);color:#fff;border:0;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;text-decoration:none}
+.empty{position:fixed;inset:0;display:none;place-items:center;align-content:center;text-align:center}
+
+body.show{font-family:Inter,system-ui,sans-serif}
+.slide.on{animation:kb 14s ease-out forwards}@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+.caption{font-family:Anton,Impact,sans-serif;color:#FFD167;display:flex;flex-direction:column;gap:.2rem}.caption b{font-weight:700}.caption small{font-family:Inter,sans-serif;color:#fff;font-size:.45em;opacity:.85}
+.controls{opacity:.35}.controls button,.controls a{background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border:1px solid rgba(255,209,103,.6);color:#FFD167;cursor:pointer;transition:box-shadow .2s}.controls button:hover,.controls a:hover{box-shadow:0 0 14px rgba(255,209,103,.6)}
+.empty i{color:#FFD167}

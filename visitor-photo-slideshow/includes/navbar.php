@@ -1,0 +1,4 @@
+<?php $cur=basename($_SERVER['SCRIPT_NAME']);$nav=['index.php'=>'Home','gallery.php'=>'Gallery','slideshow.php'=>'Slideshow','about.php'=>'About','register.php'=>'Register','admin/dashboard.php'=>'Admin'];?>
+<nav class="navbar navbar-expand-md glass vnav"><a class="navbar-brand brand" href="<?=$base?>index.php"><i></i>VISTORA</a>
+<button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#nv" aria-label="Menu"><i class="fa-solid fa-bars text-white"></i></button>
+<div class="collapse navbar-collapse justify-content-end" id="nv"><ul class="navbar-nav gap-md-1"><?php foreach($nav as $f=>$l)echo '<li class="nav-item"><a class="nav-link'.($cur===basename($f)&&($f!=='admin/dashboard.php'||$base)?' active':'').'" href="'.$base.$f.'">'.$l.'</a></li>';?></ul></div></nav>
